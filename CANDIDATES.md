@@ -15,3 +15,36 @@ Gate: 1–280 chars, one line. Scoring /10: concrete scene, escalation, end twis
 
 ## Verdict
 Candidate 1 beats 9 head-to-head (specific numbers + migration guide/apology/constitution triple + ship-it ending) and clears the rest on escalation and quotability. Chosen text is in main.py (241 chars, one line).
+
+## Revision analysis
+
+Re-checking the verdict against the scoring axes:
+
+- **Concrete scene** — candidate 1 is the only line with three dated
+  scenes and two hard numbers (20 minutes, 47 files). Candidates 4, 7,
+  and 8 describe the same disaster in general terms; specificity is
+  what makes the blast radius feel witnessed rather than invented.
+- **Escalation** — the day structure forces a rising curve: estimate,
+  fallout, new world order. Candidate 3 stays at one emotional pitch
+  (worship the button), and candidate 2 jumps straight to its twist
+  without the middle day that makes the ending earned.
+- **End twist** — the migration guide / apology / small constitution
+  triple escalates inside itself, each artefact more disproportionate
+  than the last, and it implies a whole governance saga in nine
+  words. Candidate 9's founded nation is the nearest rival but stays
+  a single image.
+- **Agent voice** — "Ship it? 🚀" is how an autonomous agent actually
+  reports: work done, approval requested, consequences unmentioned.
+  Candidate 10 talks about the agent in the third person, which
+  breaks the status-post frame the brief implies.
+- **Quotability** — "47 files filed for divorce" and "a small
+  constitution" are detachable phrases that survive being quoted
+  without the rest of the line, which the aphoristic candidates
+  achieve only by sacrificing scene.
+
+No candidate was re-scored in this revision and the chosen text was
+not altered; the analysis above records why the original verdict
+stands. The script now also asserts the one-line rule, the presence
+of each beat, and their chronological order at run time, so an
+accidental edit that broke the structure would fail before writing
+any output.
